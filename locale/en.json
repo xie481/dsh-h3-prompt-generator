@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax H3 prompt generator",
+    "description": "A plugin whose console is named MiniMax H3 prompt generator. The Host half registers the hello_demo tool, a completion route, and a history route; the Client half adds an icon to the left sidebar's panel list (the same row as the plugin market) that opens a console page with six choices: T2VA, I2VA, FL2VA, L2VA, Ref2VA, and the author’s own template (from template/h3-prompt-template.md). The usage guide stays collapsed until opened. Below the story input you choose the completion source: the local DSH DeepSeek model by default (no API key needed) or a Zhipu GLM key. A progress indicator runs beside the Generate button, and the result appears in two boxes — Chinese prompt and English prompt — each ready to copy. Every successful prompt is recorded in the History list below, where a row expands to view, copy, or delete it after a confirmation; entries live in history.json beside the plugin (up to 100, both languages). Turning the plugin off removes the tool, the routes, the sidebar entry, and the pill."
+  }
+}

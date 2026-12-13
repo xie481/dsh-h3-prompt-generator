@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-h3-prompt-generator
+      name: dsh-h3-prompt-generator
+      config: {}

@@ -1,0 +1,5 @@
+history.json
+history.json.tmp
+*.tgz
+node_modules/
+.DS_Store
